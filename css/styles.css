@@ -26,12 +26,23 @@
 
 
 /*--------------------- 导航栏-2  -----------------------*/
+.ty-navbar-2-brand {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
 .ty-navbar-2-brand .logo {
-    width: 120px;
+    width: 34px;
     height: 34px;
     opacity: 1;
     background: url(/img/logo.png);
     background-size: contain; 
+}
+.ty-navbar-2-brand .title {
+  margin-left: 4px;
+    color: #000;
+    font-size: 1.8rem;
+    font-weight: bold;
 }
 .ty-navbar-2-nav-link {
   padding: 0 20px;
